@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+Backend/venv/
+backend/venv/
+.env
+
+# YOLO
+*.pt
+*.onnx
+
+# Node
+node_modules/
+dist/
+*.local
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+.gemini/
+brain/
